@@ -66,7 +66,7 @@ Domain
 @Entity // 해당 클래스가 DB에 저장됨을 나타낸다.
 public class User {
 
-  @Id
+  @Id // pk 필드임을 명시
   @GeneratedValue(strategy = GenerationType.IDENTITY)
   private Long id;
 
@@ -86,9 +86,11 @@ public class User {
 Repository
 ---
 
-Domain 객체가 DB에 저장될 데이터 형식이라면 레파지토리는 해당 DB를 다루는 메서드를 제공하는 인터페이스이다.이미 제공되는 메서드로는 `findOne`, `findAll`, `count`, `save`, `delete` 등이 있다.
+Domain 객체가 DB에 저장될 데이터 형식이라면 레파지토리는 해당 DB를 다루는 메서드를 제공하는 인터페이스이다.
 
-사용하기 위해서 `JpaRepository`를 상속하며 상속할 때 첫 인자는 Domain 객체, 두 번째는 해당 객체의 pk를 넣어주면 된다.
+이미 제공되는 메서드로는 `findOne`, `findAll`, `count`, `save`, `delete` 등이 있다.
+
+`JpaRepository`를 상속하여 사용하며 제네릭의 첫 인자는 `Domain 객체`, 두 번째는 해당 객체의 `pk의 자료형`을 넣어주면 된다.
 
 ```java
 public interface UserRepository extends JpaRepository<User, Long> {}
