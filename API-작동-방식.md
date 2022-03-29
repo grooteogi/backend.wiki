@@ -10,12 +10,12 @@ Controller
 > 여기에는 절대로 비즈니스 로직을 담지 않아야 한다.
 
 ```java
-@RestController # REST API response를 위한 컨트롤러 임을 명시
+@RestController // REST API response를 위한 컨트롤러 임을 명시
 public class UserController {
 
   private final UserService userService;
 
-  @Autowired # 자동으로 필요한 객체를 주입해주는 어노테이션
+  @Autowired // 자동으로 필요한 객체를 주입해주는 어노테이션
   public UserController(UserService userService) {
     this.userService = userService;
   }
@@ -62,8 +62,8 @@ Domain
 
 ```java
 @Getter 
-@Setter # 게터와 세터를 자동으로 만들어주는 lambok 어노테이션
-@Entity # 해당 클래스가 DB에 저장됨을 나타낸다.
+@Setter // 게터와 세터를 자동으로 만들어주는 lambok 어노테이션
+@Entity // 해당 클래스가 DB에 저장됨을 나타낸다.
 public class User {
 
   @Id
