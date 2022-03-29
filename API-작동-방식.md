@@ -86,9 +86,9 @@ public class User {
 Repository
 ---
 
-Domain 객체가 DB에 저장될 데이터 형식이라면 레파지토리는 해당 객체를 다루는 메서드를 제공하는 인터페이스이다.
+Domain 객체가 DB에 저장될 데이터 형식이라면 레파지토리는 해당 DB를 다루는 메서드를 제공하는 인터페이스이다.이미 제공되는 메서드로는 `findOne`, `findAll`, `count`, `save`, `delete` 등이 있다.
 
-이미 제공되는 메서드로는 `findOne`, `findAll`, `count`, `save`, `delete` 등이 있다.
+사용하기 위해서 `JpaRepository`를 상속하며 상속할 때 첫 인자는 Domain 객체, 두 번째는 해당 객체의 pk를 넣어주면 된다.
 
 ```java
 public interface UserRepository extends JpaRepository<User, Long> {}
