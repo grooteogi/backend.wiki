@@ -2,14 +2,6 @@
 
 > 응답은 이것의 역순이다.
 
-API 구성 요소
----
-
-- [Controller](#controller)
-- [Service](#service)
-- [Domain](#domain)
-- [Repository](#repository)
-
 Controller
 ---
 
