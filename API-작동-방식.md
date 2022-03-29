@@ -62,7 +62,7 @@ Domain
 
 ```java
 @Getter 
-@Setter // 게터와 세터를 자동으로 만들어주는 lambok 어노테이션
+@Setter // 게터와 세터를 자동으로 만들어주는 lombok 어노테이션
 @Entity // 해당 클래스가 DB에 저장됨을 나타낸다.
 public class User {
 
