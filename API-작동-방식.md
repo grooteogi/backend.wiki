@@ -94,7 +94,7 @@ Domain 객체가 DB에 저장될 데이터 형식이라면 레파지토리는 �
 public interface UserRepository extends JpaRepository<User, Long> {}
 ```
 
-유저 DB에 접근하는 위와 같은 레파지토리가 있다고 했을 떄 서비스에서는 아래와 같이 사용한다.
+유저 DB에 접근하는 위와 같은 레파지토리가 있다고 했을 때 서비스에서는 아래와 같이 사용한다.
 
 ```java
 @Service
