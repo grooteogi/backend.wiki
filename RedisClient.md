@@ -5,12 +5,12 @@
 
 ```java
 @Service
-public class UserService {
+public class EmailService {
 
   private final RedisClient redisClient;
 
   @Autowired
-  public UserService(redisClient RedisClient) {
+  public EmailService(redisClient RedisClient) {
     this.redisClient = redisClient;
   }
 
