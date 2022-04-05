@@ -55,7 +55,6 @@ public enum ApiExceptionEnum {
   }
 ```
 
-ApiExceptionAdvice
----
+### ApiExceptionAdvice
 
 [ApiExceptionAdvice](https://github.com/grooteogi/backend/blob/develop/api/src/main/java/grooteogi/exception/ApiExceptionAdvice.java)는 예외처리를 통해 전달된 메시지와 상태코드를 api response로 반환하는 클래스이다.
