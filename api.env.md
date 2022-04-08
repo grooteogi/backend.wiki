@@ -1,4 +1,4 @@
-API 서버 상에서 필요하지만 노출되서는 안되는 환경변수는 `api/config/api.env`에 저장한다.
+API 서버 상에서 필요하지만 노출되서는 안되는 환경변수는 `./api/config/api.env`에 저장한다.
 
 ## local 환경
 
