@@ -1,8 +1,8 @@
-API 서버 상에서 필요하지만 노출되서는 안되는 환경변수는 `./api/config/api.env`에 저장한다.
+API 서버 상에서 필요하지만 노출되서는 안되는 환경변수는 `./api/config/dev.env`에 저장한다.
 
 ## local 환경
 
-docker-compose.local.yml을 실행하면 알아서 해당 `api.env`를 불러오기 때문에 설정할 것은 따로 없다.
+docker-compose.local.yml을 실행하면 알아서 해당 `dev.env`를 불러오기 때문에 설정할 것은 따로 없다.
 
 ## dev 환경
 
